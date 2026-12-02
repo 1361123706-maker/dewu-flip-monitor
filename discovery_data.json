@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:03:24.717105+00:00",
+  "updated_at": "2026-12-02T05:17:28.189557+00:00",
   "count": 22,
   "source": "识货",
   "products": [
@@ -1337,7 +1337,7 @@
       "sku_identity_complete": false,
       "all_coupon_urls": [],
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "final_buy_price": null,
@@ -1404,7 +1404,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1468,7 +1468,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1533,7 +1533,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1598,7 +1598,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1663,7 +1663,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1728,7 +1728,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1793,7 +1793,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,
@@ -1858,7 +1858,7 @@
         "calculation_status": "missing_base_price"
       },
       "hard_exclude": true,
-      "hard_exclude_reason": "SKU页面重新验证失败，禁止使用旧商品级价格",
+      "hard_exclude_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "category": "excluded",
       "category_reason": "缺少货号/配色/可定位SKU，禁止使用商品级最低价计算利润",
       "sku_buy_price": null,

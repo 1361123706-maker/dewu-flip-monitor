@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:31:49.604034+00:00",
+  "updated_at": "2026-12-17T01:13:16.696060+00:00",
   "count": 22,
   "source": "识货",
   "products": [
@@ -25,7 +25,7 @@
         "38": 380.0,
         "38⅔": 380.0,
         "39⅓": 380.0,
-        "40": 375.0,
+        "40": 380.0,
         "40⅔": 380.0,
         "41⅓": 380.0,
         "42": 390.0,
@@ -37,9 +37,9 @@
         "46": 410.0,
         "46⅔": 670.0,
         "47⅓": 850.0,
-        "48": 1120.0,
+        "48": 1030.0,
         "48⅔": 530.0,
-        "49⅓": 1120.0,
+        "49⅓": 1030.0,
         "51⅓": 990.0,
         "52⅔": 100000.0,
         "35": 660.0,
@@ -161,7 +161,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-16T18:31:49.603390+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695062+00:00"
     },
     {
       "name": "Apple/苹果 iPhone17 Pro 5G 手机 航空级铝合金材质 全新散热系统 7层抗反射涂层 4800万像素后摄全覆盖 全网通 双卡双待 视网膜屏",
@@ -303,7 +303,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-16T18:31:49.603445+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695135+00:00"
     },
     {
       "name": "Nike Air Force 1 空军一号 板鞋 轻便舒适百搭耐磨防滑复古",
@@ -322,7 +322,7 @@
       "buy_price_type": "product_level_price",
       "size_price_map": {
         "32": 460.0,
-        "33.5": 630.0,
+        "33.5": 610.0,
         "35": 630.0,
         "35.5": 640.0,
         "36": 507.0,
@@ -343,13 +343,13 @@
         "45.5": 620.0,
         "46": 620.0,
         "47": 840.0,
-        "47.5": 640.0,
-        "48": 1120.0,
+        "47.5": 630.0,
+        "48": 1260.0,
         "48.5": 690.0,
         "49.5": 770.0,
         "50": 1420.0,
         "50.5": 770.0,
-        "51.5": 1290.0,
+        "51.5": 1280.0,
         "259": 8.0,
         "7": 500.0,
         "8": 460.0,
@@ -467,7 +467,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-16T18:31:49.603551+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695300+00:00"
     },
     {
       "name": "【徐璐同款】Adidas/阿迪达斯 Firebird系列快干耐磨防风透气三条纹梭织立领夹克 KB2466",
@@ -606,7 +606,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 6,
-      "bridge_updated_at": "2026-12-16T18:31:49.603599+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695376+00:00"
     },
     {
       "name": "Apple/苹果 iPhone18 Pro Max 手机 新一代C2信号解调器 双16核神经网络 AI任务轻松搞定 超大VC均热板 电竞散热一键解决",
@@ -694,7 +694,7 @@
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": " ¥ 160 Blue Fox/蓝狐 Aura A1 手机 LCD高刷新 护眼屏 双扬 智能直板 ¥ 1350 Samsung/三星 Galaxy Z Fold8 折叠屏手机 201g超轻薄 旗舰性能 4:3宽幅内屏阔折叠 ¥ 10600 Apple/苹果 iPhone17 手机 标准版 超瓷晶面板2 防刮屏幕技术 5核GPU 120hz高刷 1800万前摄 自适应AI摄像 双卡 全网通 视网膜屏 ¥ ",
+            "evidence": "ONOR/荣耀 X80 Pro Max 5G手机 11000mAh大电池 金标抗摔 AI 长续航 ¥ 1510 Samsung/三星 Galaxy Z Fold8 折叠屏手机 201g超轻薄 旗舰性能 4:3宽幅内屏阔折叠 ¥ 10600 realme/真我 GT8 Pro 5G手机 自研灵动窗口功能 2K 144Hz苍穹屏 2亿大底潜望镜头 旗舰定制Q10+发光材料 峰值亮度 7000nit ¥ 32",
             "source": "shihuo_detail_text"
           }
         ],
@@ -766,14 +766,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-16T18:31:49.603648+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695448+00:00"
     },
     {
       "name": "李宁 利刃4 V2 篮球鞋 䨻科技聚氨酯大底全掌稳定减震回弹轻便网面透气防滑耐磨支撑实战轻量止滑内向比赛抗扭春夏防泼水",
       "product_code": "ABAU037-8",
-      "color": "暗夜黑、草长莺飞/罗兰、粉黛、金盏、荧光耀粉/标准白、荧光明黄、青莲、哥窑、草莓熊、白珍珠、初荷、云雾白、斑彩螺、胭脂念、游云惊龙、绿色、荧光绿/海豚蓝、独白、",
+      "color": "暗夜黑、草长莺飞/罗兰、粉黛、金盏、荧光耀粉/标准白、荧光明黄、青莲、哥窑、草莓熊、白珍珠、初荷、云雾白、胭脂念、斑彩螺、游云惊龙、绿色、荧光绿/海豚蓝、独白、",
       "size": null,
-      "selected_variant": "暗夜黑、草长莺飞/罗兰、粉黛、金盏、荧光耀粉/标准白、荧光明黄、青莲、哥窑、草莓熊、白珍珠、初荷、云雾白、斑彩螺、胭脂念、游云惊龙、绿色、荧光绿/海豚蓝、独白、, 44",
+      "selected_variant": "暗夜黑、草长莺飞/罗兰、粉黛、金盏、荧光耀粉/标准白、荧光明黄、青莲、哥窑、草莓熊、白珍珠、初荷、云雾白、胭脂念、斑彩螺、游云惊龙、绿色、荧光绿/海豚蓝、独白、, 44",
       "search_key": "李宁 利刃4 V2 篮球鞋 䨻科技聚氨酯大底全掌稳定减震回弹轻便网面透气防滑耐磨支撑实战轻量止滑内向比赛抗扭春夏防泼水 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=4854227&styleId=147371995",
       "goods_id": "4854227",
@@ -914,14 +914,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-16T18:31:49.603717+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695586+00:00"
     },
     {
       "name": "Coach city 33 磁扣拉链开合涂层PVC拼皮革购物袋单肩托特包手提包",
       "product_code": "Coach/",
-      "color": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、脂粉色、干草色、红色拼咖啡色、卡其色拼粉色、【礼",
+      "color": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、干草色、脂粉色、红色拼咖啡色、卡其色拼粉色、【礼",
       "size": null,
-      "selected_variant": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、脂粉色、干草色、红色拼咖啡色、卡其色拼粉色、【礼",
+      "selected_variant": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、干草色、脂粉色、红色拼咖啡色、卡其色拼粉色、【礼",
       "search_key": "Coach city 33 磁扣拉链开合涂层PVC拼皮革购物袋单肩托特包手提包 | 货号 Coach/ | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=6343579&styleId=304230132",
       "goods_id": "6343579",
@@ -932,7 +932,7 @@
       "buy_price": 0.01,
       "buy_price_type": "product_level_price",
       "size_price_map": {
-        "15": 1230.0,
+        "15": 1220.0,
         "1": 1420.0,
         "5": 1340.0,
         "6": 1340.0,
@@ -987,7 +987,7 @@
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1230 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
+            "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1220 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
             "source": "shihuo_detail_text"
           }
         ],
@@ -1000,7 +1000,7 @@
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1230 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
+            "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1220 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
             "source": "shihuo_detail_text"
           }
         ],
@@ -1022,7 +1022,7 @@
           "threshold": null,
           "url": "None",
           "stackable": false,
-          "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1230 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
+          "evidence": "。 更多问答详情请查看完整列表。 首页 商家合作 关于识货 发布视频 AI查价助手 开放平台 下载识货App 立即打开 1 / 12 全部 15 ¥ 1220 4.0折 百亿补贴 总销5900+ 月销250+ C o a c h c i t y 3 3 磁 扣 拉 链 开 合 涂 层 P V C 拼 皮 革 购 物 袋 单 肩 托 特 包 手 提 包 沙色 City 双12手提包热销榜 N0.1 CV97",
           "source": "shihuo_detail_text"
         }
       ],
@@ -1089,7 +1089,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-16T18:31:49.603753+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695649+00:00"
     },
     {
       "name": "Ecovacs/科沃斯 T90 PRO 扫地机器人 扫拖 烘干 大吸力 防缠绕 自清洁 自动集尘 回洗快充 超长续航",
@@ -1259,7 +1259,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-16T18:31:49.603781+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695694+00:00"
     },
     {
       "name": "李宁 CBA联赛 耐磨防滑 比赛训练 室内外 手感之王 吸湿水泥地 标准 PU篮球 LBQK957",
@@ -1391,7 +1391,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-16T18:31:49.603811+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695743+00:00"
     },
     {
       "name": "Xds/喜德盛 2026款 RC200 禧玛诺 多速别 铝合金 超轻 公路车",
@@ -1516,7 +1516,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 10,
-      "bridge_updated_at": "2026-12-16T18:31:49.603835+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695781+00:00"
     },
     {
       "name": "【大迫杰同款】COROS/高驰 PACE 4 双频全星座运动音乐马拉松跑步爬楼越野超长续航智能男女同款手表",
@@ -1657,14 +1657,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-16T18:31:49.603860+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695821+00:00"
     },
     {
       "name": "【徐若晗同款】JELLYCAT 动物系列 Blossom 花布邦尼兔 毛绒玩具",
       "product_code": "ffb57512",
-      "color": "白芮（乳白色）、派朵尔（米色）、胭脂粉色、樱花粉色、布络木（灰色）、米色、淡紫色、乳白色、樱花白、黄色、银色、紫茉莉色、海蓝色、桃粉色、米棕色、粉色、绿色、桃色",
+      "color": "白芮（乳白色）、派朵尔（米色）、胭脂粉色、樱花粉色、布络木（灰色）、米色、淡紫色、乳白色、樱花白、黄色、银色、紫茉莉色、海蓝色、桃粉色、绿色、粉色、米棕色、桃色",
       "size": null,
-      "selected_variant": "白芮（乳白色）、派朵尔（米色）、胭脂粉色、樱花粉色、布络木（灰色）、米色、淡紫色、乳白色、樱花白、黄色、银色、紫茉莉色、海蓝色、桃粉色、米棕色、粉色、绿色、桃色",
+      "selected_variant": "白芮（乳白色）、派朵尔（米色）、胭脂粉色、樱花粉色、布络木（灰色）、米色、淡紫色、乳白色、樱花白、黄色、银色、紫茉莉色、海蓝色、桃粉色、绿色、粉色、米棕色、桃色",
       "search_key": "【徐若晗同款】JELLYCAT 动物系列 Blossom 花布邦尼兔 毛绒玩具 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=1218420&styleId=663405845",
       "goods_id": "1218420",
@@ -1784,14 +1784,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-16T18:31:49.603881+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695854+00:00"
     },
     {
       "name": "brook/布鲁克 V12民谣初学者吉他单板",
       "product_code": "V12N-",
-      "color": "V12NDCM原木色哑光缺角民谣41寸、V12GACM复古色哑光缺角民谣40寸、V12NACM原木色哑光缺角民谣40寸、V12GDCM复古色哑光缺角民谣41寸、",
+      "color": "V12NDCM原木色哑光缺角民谣41寸、V12RACM油黑色哑光缺角民谣40寸、V12NACM原木色哑光缺角民谣40寸、V12GDCM复古色哑光缺角民谣41寸、",
       "size": null,
-      "selected_variant": "V12NDCM原木色哑光缺角民谣41寸、V12GACM复古色哑光缺角民谣40寸、V12NACM原木色哑光缺角民谣40寸、V12GDCM复古色哑光缺角民谣41寸、, 601",
+      "selected_variant": "V12NDCM原木色哑光缺角民谣41寸、V12RACM油黑色哑光缺角民谣40寸、V12NACM原木色哑光缺角民谣40寸、V12GDCM复古色哑光缺角民谣41寸、, 601",
       "search_key": "brook/布鲁克 V12民谣初学者吉他单板 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=3974355&styleId=83911484",
       "goods_id": "3974355",
@@ -1933,7 +1933,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-16T18:31:49.603918+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695912+00:00"
     },
     {
       "name": "全部 商品 优惠 晒物",
@@ -2047,7 +2047,7 @@
       "estimated_profit_confirmation": "买入价和得物售价均不足",
       "income_confirmed": false,
       "income_confirmation_reason": "买入价和得物售价均不足",
-      "bridge_updated_at": "2026-12-16T18:31:49.603952+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695937+00:00"
     },
     {
       "name": "商品",
@@ -2151,7 +2151,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.603971+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695957+00:00"
     },
     {
       "name": "AJ11",
@@ -2255,7 +2255,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.603981+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695973+00:00"
     },
     {
       "name": "欧文4",
@@ -2359,7 +2359,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.603990+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.695987+00:00"
     },
     {
       "name": "LBJ15",
@@ -2463,7 +2463,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.603998+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.696000+00:00"
     },
     {
       "name": "ultra boost",
@@ -2567,7 +2567,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.604007+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.696018+00:00"
     },
     {
       "name": "Jordan",
@@ -2671,7 +2671,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.604015+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.696031+00:00"
     },
     {
       "name": "Air force 1",
@@ -2775,7 +2775,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.604025+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.696044+00:00"
     },
     {
       "name": "球鞋90秒",
@@ -2879,7 +2879,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-16T18:31:49.604033+00:00"
+      "bridge_updated_at": "2026-12-17T01:13:16.696058+00:00"
     }
   ]
 }

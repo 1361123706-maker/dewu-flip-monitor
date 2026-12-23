@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T20:11:43.552779+00:00",
+  "updated_at": "2026-12-23T01:53:11.404613+00:00",
   "count": 22,
   "source": "识货",
   "products": [
     {
       "name": "【宋雨琦同款】 adidas Originals Superstar 板鞋 轻便贝壳头薄底舒适百搭耐磨复古",
       "product_code": "JI0079",
-      "color": "黑色/白色、低帮/女款/白色/黑色、大童/深白色、亮白/黑色、白色/金色/纯黑色、Black/White 黑白/黑标、马年限定/白色/柔和棕/矾土棕、White",
+      "color": "黑色/白色、低帮/女款/白色/黑色、大童/深白色、亮白/黑色、白色/金色/纯黑色、马年限定/白色/柔和棕/矾土棕、Black/White 黑白/黑标、White",
       "size": null,
-      "selected_variant": "黑色/白色、低帮/女款/白色/黑色、大童/深白色、亮白/黑色、白色/金色/纯黑色、Black/White 黑白/黑标、马年限定/白色/柔和棕/矾土棕、White",
+      "selected_variant": "黑色/白色、低帮/女款/白色/黑色、大童/深白色、亮白/黑色、白色/金色/纯黑色、马年限定/白色/柔和棕/矾土棕、Black/White 黑白/黑标、White",
       "search_key": "【宋雨琦同款】 adidas Originals Superstar 板鞋 轻便贝壳头薄底舒适百搭耐磨复古 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=358&styleId=409900525",
       "goods_id": "358",
@@ -19,20 +19,20 @@
       "buy_price": 320.0,
       "buy_price_type": "product_level_price",
       "size_price_map": {
-        "36": 360.0,
-        "36⅔": 360.0,
+        "36": 350.0,
+        "36⅔": 350.0,
         "37⅓": 375.0,
-        "38": 370.0,
+        "38": 360.0,
         "38⅔": 360.0,
-        "39⅓": 370.0,
+        "39⅓": 360.0,
         "40": 350.0,
         "40⅔": 357.0,
         "41⅓": 368.0,
-        "42": 390.0,
+        "42": 380.0,
         "42⅔": 380.0,
         "43⅓": 390.0,
-        "44": 360.0,
-        "44⅔": 380.0,
+        "44": 370.0,
+        "44⅔": 350.0,
         "45⅓": 350.0,
         "46": 400.0,
         "46⅔": 530.0,
@@ -161,7 +161,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-22T20:11:43.551853+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.403940+00:00"
     },
     {
       "name": "Apple/苹果 iPhone17 Pro 5G 手机 航空级铝合金材质 全新散热系统 7层抗反射涂层 4800万像素后摄全覆盖 全网通 双卡双待 视网膜屏",
@@ -230,7 +230,7 @@
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": " AI查价助手 开放平台 下载识货App 立即打开 1 / 8 全部 3 256GB ¥8000 512GB ¥10550 1TB ¥13260 ¥ 8000 7.3折 国家补贴 总销2万+ 月销800+ A p p l e / 苹 果 i P h o n e 1 7 P r o 5 G 手 机 航 空 级 铝 合 金 材 质 全 新 散 热 系 统 7 层 抗 反 射 涂 层 4 8 0 0 万 像 素",
+            "evidence": " AI查价助手 开放平台 下载识货App 立即打开 1 / 8 全部 3 256GB ¥8000 512GB ¥10550 1TB ¥13260 ¥ 8000 7.3折 国家补贴 总销2万+ 月销750+ A p p l e / 苹 果 i P h o n e 1 7 P r o 5 G 手 机 航 空 级 铝 合 金 材 质 全 新 散 热 系 统 7 层 抗 反 射 涂 层 4 8 0 0 万 像 素",
             "source": "shihuo_detail_text"
           }
         ],
@@ -303,7 +303,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-22T20:11:43.551926+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404000+00:00"
     },
     {
       "name": "Nike Air Force 1 空军一号 板鞋 轻便舒适百搭耐磨防滑复古",
@@ -329,19 +329,19 @@
         "36.5": 510.0,
         "37.5": 510.0,
         "38": 473.0,
-        "38.5": 490.0,
+        "38.5": 480.0,
         "39": 550.0,
         "40": 530.0,
         "40.5": 570.0,
         "41": 481.0,
-        "42": 530.0,
-        "42.5": 500.0,
-        "43": 530.0,
-        "44": 530.0,
-        "44.5": 530.0,
-        "45": 550.0,
+        "42": 490.0,
+        "42.5": 470.0,
+        "43": 476.0,
+        "44": 480.0,
+        "44.5": 490.0,
+        "45": 510.0,
         "45.5": 620.0,
-        "46": 596.0,
+        "46": 600.0,
         "47": 900.0,
         "47.5": 630.0,
         "48": 1260.0,
@@ -467,7 +467,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-22T20:11:43.552093+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404114+00:00"
     },
     {
       "name": "【徐璐同款】Adidas/阿迪达斯 Firebird系列快干耐磨防风透气三条纹梭织立领夹克 KB2466",
@@ -486,7 +486,7 @@
       "buy_price_type": "product_level_price",
       "size_price_map": {
         "XS": 510.0,
-        "S": 460.0,
+        "S": 450.0,
         "M": 450.0,
         "L": 440.0,
         "XL": 450.0,
@@ -606,14 +606,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 6,
-      "bridge_updated_at": "2026-12-22T20:11:43.552162+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404166+00:00"
     },
     {
       "name": "Apple/苹果 iPhone18 Pro Max 手机 新一代C2信号解调器 双16核神经网络 AI任务轻松搞定 超大VC均热板 电竞散热一键解决",
       "product_code": "iPhone18",
-      "color": "银色、勃艮第酒红色、冰川蓝色、黑色",
+      "color": "银色、冰川蓝色、勃艮第酒红色、黑色",
       "size": null,
-      "selected_variant": "银色、勃艮第酒红色、冰川蓝色、黑色",
+      "selected_variant": "银色、冰川蓝色、勃艮第酒红色、黑色",
       "search_key": "Apple/苹果 iPhone18 Pro Max 手机 新一代C2信号解调器 双16核神经网络 AI任务轻松搞定 超大VC均热板 电竞散热一键解决 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=9719149&styleId=1153172787",
       "goods_id": "9719149",
@@ -679,11 +679,11 @@
             "type": "折扣",
             "platform": "",
             "amount": null,
-            "rate": 0.81,
+            "rate": 0.82,
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": "下载识货App 立即打开 1 / 2 全部 4 256GB ¥10160 512GB ¥11800 1TB ¥15300 2TB ¥19420 ¥ 10160 8.1折 国家补贴 总销4100+ 月销850+ A p p l e / 苹 果 i P h o n e 1 8 P r o M a x 手 机 新 一 代 C 2 信 号 解 调 器 双 1 6 核 神 经 网 络 A I 任 务 轻 松 搞 定",
+            "evidence": "下载识货App 立即打开 1 / 2 全部 4 256GB ¥10160 512GB ¥11800 1TB ¥15300 2TB ¥19420 ¥ 10160 8.2折 国家补贴 总销4000+ 月销850+ A p p l e / 苹 果 i P h o n e 1 8 P r o M a x 手 机 新 一 代 C 2 信 号 解 调 器 双 1 6 核 神 经 网 络 A I 任 务 轻 松 搞 定",
             "source": "shihuo_detail_text"
           },
           {
@@ -694,7 +694,7 @@
             "threshold": null,
             "url": "None",
             "stackable": false,
-            "evidence": "手机 双卡双待 直板按键 全网通 ¥ 170 守护宝 K530 4G 手机 远程定位 智能语音播报 ¥ 192 Samsung/三星 Galaxy Z Fold8 折叠屏手机 201g超轻薄 旗舰性能 4:3宽幅内屏阔折叠 ¥ 10600 Nokia/诺基亚 HMD 101 4G 手机 语音播报 小巧便携 ¥ 140 Blue Fox/蓝狐 Aura A1 手机 LCD高刷新 护眼屏 双扬 智能直板 ¥",
+            "evidence": "亿APO超级长焦 天玑9500 ¥ 4210 小辣椒 Z6 4G 手机 大屏幕 高清通话 超长待机 ¥ 110 Samsung/三星 Galaxy Z Fold8 折叠屏手机 201g超轻薄 旗舰性能 4:3宽幅内屏阔折叠 ¥ 10600 Nokia/诺基亚 HMD 102 4G 手机 大按键 全网通 双卡双待 ¥ 140 K-Touch/天语 N1 4G 手机 大声 按键 大喇叭 大屏 老人机 全网通",
             "source": "shihuo_detail_text"
           }
         ],
@@ -766,14 +766,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-22T20:11:43.552229+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404217+00:00"
     },
     {
       "name": "李宁 利刃4 V2 篮球鞋 䨻科技聚氨酯大底全掌稳定减震回弹轻便网面透气防滑耐磨支撑实战轻量止滑内向比赛抗扭春夏防泼水",
       "product_code": "ABAU037-8",
-      "color": "暗夜黑、草长莺飞/罗兰、金盏、荧光耀粉/标准白、粉黛、荧光明黄、青莲、哥窑、初荷、荧光绿/海豚蓝、草莓熊、白珍珠、胭脂念、云雾白、斑彩螺、游云惊龙、绿色、碎影、",
+      "color": "暗夜黑、草长莺飞/罗兰、金盏、荧光耀粉/标准白、粉黛、荧光明黄、青莲、哥窑、初荷、荧光绿/海豚蓝、草莓熊、白珍珠、胭脂念、云雾白、斑彩螺、游云惊龙、碎影、绿色、",
       "size": null,
-      "selected_variant": "暗夜黑、草长莺飞/罗兰、金盏、荧光耀粉/标准白、粉黛、荧光明黄、青莲、哥窑、初荷、荧光绿/海豚蓝、草莓熊、白珍珠、胭脂念、云雾白、斑彩螺、游云惊龙、绿色、碎影、, 39.5",
+      "selected_variant": "暗夜黑、草长莺飞/罗兰、金盏、荧光耀粉/标准白、粉黛、荧光明黄、青莲、哥窑、初荷、荧光绿/海豚蓝、草莓熊、白珍珠、胭脂念、云雾白、斑彩螺、游云惊龙、碎影、绿色、, 39.5",
       "search_key": "李宁 利刃4 V2 篮球鞋 䨻科技聚氨酯大底全掌稳定减震回弹轻便网面透气防滑耐磨支撑实战轻量止滑内向比赛抗扭春夏防泼水 | 货号 未明确 | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=4854227&styleId=147371995",
       "goods_id": "4854227",
@@ -795,7 +795,7 @@
         "42": 360.0,
         "43": 350.0,
         "43.5": 360.0,
-        "44": 353.0,
+        "44": 350.0,
         "45": 360.0,
         "46": 360.0,
         "47.5": 340.0,
@@ -914,14 +914,14 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-22T20:11:43.552328+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404291+00:00"
     },
     {
       "name": "Coach city 33 磁扣拉链开合涂层PVC拼皮革购物袋单肩托特包手提包",
       "product_code": "Coach/",
-      "color": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、干草色、红色拼咖啡色、米色拼紫色、脂粉色、卡其色拼粉色、【礼",
+      "color": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、干草色、红色拼咖啡色、脂粉色、卡其色拼粉色、【礼",
       "size": null,
-      "selected_variant": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、干草色、红色拼咖啡色、米色拼紫色、脂粉色、卡其色拼粉色、【礼",
+      "selected_variant": "沙色、粉笔白色、黑色拼棕色、灰褐色、炭黑色、浅褐色拼棕色、海军蓝色 CV976-IMNAV、黑加仑、米色拼紫色、干草色、红色拼咖啡色、脂粉色、卡其色拼粉色、【礼",
       "search_key": "Coach city 33 磁扣拉链开合涂层PVC拼皮革购物袋单肩托特包手提包 | 货号 Coach/ | 配色 未明确 | 尺码 未明确",
       "shihuo_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=6343579&styleId=304230132",
       "goods_id": "6343579",
@@ -1090,7 +1090,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-22T20:11:43.552383+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404334+00:00"
     },
     {
       "name": "Ecovacs/科沃斯 T90 PRO 扫地机器人 扫拖 烘干 大吸力 防缠绕 自清洁 自动集尘 回洗快充 超长续航",
@@ -1260,7 +1260,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-22T20:11:43.552420+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404363+00:00"
     },
     {
       "name": "李宁 CBA联赛 耐磨防滑 比赛训练 室内外 手感之王 吸湿水泥地 标准 PU篮球 LBQK957",
@@ -1392,7 +1392,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-22T20:11:43.552462+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404400+00:00"
     },
     {
       "name": "Xds/喜德盛 2026款 RC200 禧玛诺 多速别 铝合金 超轻 公路车",
@@ -1518,7 +1518,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 10,
-      "bridge_updated_at": "2026-12-22T20:11:43.552497+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404427+00:00"
     },
     {
       "name": "【大迫杰同款】COROS/高驰 PACE 4 双频全星座运动音乐马拉松跑步爬楼越野超长续航智能男女同款手表",
@@ -1659,7 +1659,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 8,
-      "bridge_updated_at": "2026-12-22T20:11:43.552533+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404454+00:00"
     },
     {
       "name": "【徐若晗同款】JELLYCAT 动物系列 Blossom 花布邦尼兔 毛绒玩具",
@@ -1786,7 +1786,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 7,
-      "bridge_updated_at": "2026-12-22T20:11:43.552561+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404476+00:00"
     },
     {
       "name": "brook/布鲁克 V12民谣初学者吉他单板",
@@ -1935,7 +1935,7 @@
         "promotion_calculation": true
       },
       "evidence_count": 9,
-      "bridge_updated_at": "2026-12-22T20:11:43.552613+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404515+00:00"
     },
     {
       "name": "全部 商品 优惠 晒物",
@@ -2049,7 +2049,7 @@
       "estimated_profit_confirmation": "买入价和得物售价均不足",
       "income_confirmed": false,
       "income_confirmation_reason": "买入价和得物售价均不足",
-      "bridge_updated_at": "2026-12-22T20:11:43.552637+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404533+00:00"
     },
     {
       "name": "商品",
@@ -2153,7 +2153,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552655+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404547+00:00"
     },
     {
       "name": "AJ11",
@@ -2257,7 +2257,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552669+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404558+00:00"
     },
     {
       "name": "欧文4",
@@ -2361,7 +2361,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552681+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404568+00:00"
     },
     {
       "name": "LBJ15",
@@ -2465,7 +2465,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552692+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404577+00:00"
     },
     {
       "name": "ultra boost",
@@ -2569,7 +2569,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552703+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404585+00:00"
     },
     {
       "name": "Jordan",
@@ -2673,7 +2673,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552747+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404594+00:00"
     },
     {
       "name": "Air force 1",
@@ -2777,7 +2777,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552766+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404603+00:00"
     },
     {
       "name": "球鞋90秒",
@@ -2881,7 +2881,7 @@
         "coupon": false,
         "promotion_calculation": true
       },
-      "bridge_updated_at": "2026-12-22T20:11:43.552777+00:00"
+      "bridge_updated_at": "2026-12-23T01:53:11.404612+00:00"
     }
   ]
 }
